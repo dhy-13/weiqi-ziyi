@@ -7,6 +7,7 @@
 - **版本**：v1.5.0
 - **形态**：单个 `围棋自弈.html` 文件（HTML + CSS + 原生 JavaScript，无第三方依赖，无构建步骤）
 - **运行环境**：任意现代浏览器
+- **仓库地址**：https://github.com/dhy-13/weiqi-ziyi （GitHub 仓库名只支持 ASCII，仓库路径取拼音 `weiqi-ziyi`）
 - **项目内部说明**：[PROJECT_MEMORY.md](PROJECT_MEMORY.md)
 
 ## 快速开始

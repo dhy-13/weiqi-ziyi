@@ -16,7 +16,7 @@
 - 入口：`围棋自弈.html`（146,000 字节，3,618 行；HTML + 内联 CSS + 内联 JavaScript）
 - 平台：任意现代浏览器；双击打开即可
 - 外部依赖：无（文件中唯一出现的 `www.w3.org` 是 SVG 命名空间，不是网络请求）
-- 公开仓库：https://github.com/dhy-13/围棋自弈 （public，默认分支 `main`）
+- 公开仓库：https://github.com/dhy-13/weiqi-ziyi （public，默认分支 `main`；GitHub 仓库名只支持 ASCII，故仓库路径用拼音 `weiqi-ziyi`，中文项目名为「围棋自弈」）
 - 许可证：仓库暂未声明开源许可证
 - 当前状态：active；首次发布完成，尚未做功能改动
 
@@ -73,3 +73,4 @@
 | 日期 | 版本 | 变更 |
 |---|---|---|
 | 2026-12-26 | v1.5.0 | 首次公开：导入单文件 `围棋自弈.html`（内容未改），补充 `README.md` 与 `PROJECT_MEMORY.md` |
+| 2026-12-26 | v1.5.0 | 修正仓库 URL；记录 GitHub 仓库名 ASCII 限制（中文名「围棋自弈」→ 仓库路径 `weiqi-ziyi`） |
