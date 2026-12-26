@@ -1,0 +1,3 @@
+# Store text as LF and check it out as LF on every platform, so cloned files
+# such as 围棋自弈.html stay byte-identical to the original single-file build.
+* text=auto eol=lf

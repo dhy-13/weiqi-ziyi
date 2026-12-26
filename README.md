@@ -46,7 +46,9 @@
 围棋自弈/
 ├─ 围棋自弈.html        应用本体（单文件，离线可用）
 ├─ README.md            本说明
-└─ PROJECT_MEMORY.md    项目内部说明 / 维护记忆
+├─ PROJECT_MEMORY.md    项目内部说明 / 维护记忆
+├─ .gitattributes       统一 LF 行尾，保证克隆后的文件与原文件逐字节一致
+└─ .gitignore           忽略系统 / 编辑器杂项文件
 ```
 
 ## 版本

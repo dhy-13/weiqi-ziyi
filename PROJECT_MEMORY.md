@@ -26,7 +26,9 @@
 围棋自弈/
 ├─ 围棋自弈.html        应用本体（单文件，离线可用）
 ├─ README.md            仓库首页说明
-└─ PROJECT_MEMORY.md    本文件：项目内部说明 / 维护记忆
+├─ PROJECT_MEMORY.md    本文件：项目内部说明 / 维护记忆
+├─ .gitattributes       统一 LF 行尾（保证克隆文件与原文件逐字节一致）
+└─ .gitignore           忽略系统 / 编辑器杂项文件
 ```
 
 ## 4. 源码区块地图
@@ -74,3 +76,4 @@
 |---|---|---|
 | 2026-12-26 | v1.5.0 | 首次公开：导入单文件 `围棋自弈.html`（内容未改），补充 `README.md` 与 `PROJECT_MEMORY.md` |
 | 2026-12-26 | v1.5.0 | 修正仓库 URL；记录 GitHub 仓库名 ASCII 限制（中文名「围棋自弈」→ 仓库路径 `weiqi-ziyi`） |
+| 2026-12-26 | v1.5.0 | 新增 `.gitattributes`（LF 行尾，防止 Windows autocrlf 改变克隆内容）与 `.gitignore` |
